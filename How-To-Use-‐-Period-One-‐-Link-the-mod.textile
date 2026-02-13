@@ -7,7 +7,7 @@ and then extract the dll from my mod in the mod page
 (I uses Chinese,cilck the Middle Button as you see)
 open your IDE(example.Visual Studio), and open your mod source
 <img width="776" height="537" alt="image" src="https://github.com/user-attachments/assets/23251f36-08da-4e7d-a35d-818424c02385" />
-(the blue button which writes "浏览(B)..."is what you should click)
+(the same position of the blue button which writes "浏览(B)..."is what you should click)
 <img width="946" height="533" alt="image" src="https://github.com/user-attachments/assets/1c94fa18-fd5c-412f-b167-b2df372aebdc" />
 (the extract path is in Documents/My Games/Terraria/tModLoader/ModReader,do not know linux path)
 add this dll's reference to your mod source,and then you can have the Code Completion of my mod
