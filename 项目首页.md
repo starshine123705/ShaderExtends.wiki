@@ -12,7 +12,7 @@
 ### 快速导航
 1.  [[快速开始]] - 环境搭建与基础加载
 2.  [[API 核心参考]] - 深入了解接口定义
-3.  [[FCS 编译体系]] - 关于自定义着色器格式
+3.  [[FCS 编译手册]] - 关于自定义着色器格式
 
 ---
 > **项目状态**：当前处于早期开发阶段。如果您发现任何 Bug，欢迎在 [Steam 评论区](https://steamcommunity.com/sharedfiles/filedetails/?id=3149806495) 或 GitHub Issue 提交。
