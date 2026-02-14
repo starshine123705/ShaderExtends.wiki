@@ -1,10 +1,18 @@
-- Getting Started
-  - [[安装与环境|Getting-Started]]
-  - [[API 使用|API-Usage]]
-  - [[参数与材质|API-Types]]
-- Guides
-  - [[渲染流程|Render-Workflow]]
-  - [[后处理示例|PostProcess-Example]]
-- Information
-  - [[常见问题|FAQ]]
-  - [[更新日志|Change-  Log]]
+## Getting Started
+
+* [[安装与环境|Getting-Started]]
+  * [[API 使用|API-Usage]]
+  * [[参数与材质|API-Types]]
+* [[API Reference|API-Reference]]
+
+## Guides
+
+* [[渲染流程|Render-Workflow]]
+* [[后处理示例|PostProcess-Example]]
+
+## Communication
+
+* [[常见问题|FAQ]]
+* [[提交 Issue|Submit-Issue]]
+
+## Information
