@@ -2,7 +2,6 @@
 
 * [[Home|项目首页]]
 * [[Getting-Started|快速开始]]
-* [安装指南](https://github.com/starshine123705/ShaderExtends/wiki/Getting-Started#1-引用库文件)
 * [[FCS-System|FCS 编译手册]]
 
 ## 开发手册 (Guides)
