@@ -12,7 +12,6 @@
 
 ## 故障排查 (Support)
 
-* [[Troubleshooting|已知问题 (FAQ)]]
 * [提交 Bug 反馈](https://github.com/starshine123705/ShaderExtends/issues/new)
 * [Steam 创意工坊页面](https://steamcommunity.com/sharedfiles/filedetails/?id=3149806495)
 
