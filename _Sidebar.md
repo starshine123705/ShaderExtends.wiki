@@ -1,22 +1,23 @@
-## Getting Started
+## 入门指南 (Getting Started)
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [[Home|项目首页]]
+* [[Getting-Started|快速开始]]
+* [安装指南](https://github.com/starshine123705/ShaderExtends/wiki/Getting-Started#1-引用库文件)
+* [[FCS-System|FCS 编译手册]]
 
-## Migration Guide
+## 开发手册 (Guides)
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [[API-Reference|API 核心参考]]
+* [[FCS-System#顶点布局映射|顶点布局说明]]
+* [代码示例](https://github.com/starshine123705/ShaderExtends/blob/master/ShaderExtends.cs)
 
-## Communication
+## 故障排查 (Support)
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [[Troubleshooting|已知问题 (FAQ)]]
+* [提交 Bug 反馈](https://github.com/starshine123705/ShaderExtends/issues/new)
+* [Steam 创意工坊页面](https://steamcommunity.com/sharedfiles/filedetails/?id=3149806495)
 
-## Information
+## 项目信息 (Information)
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [更新日志 (Change Log)](https://github.com/starshine123705/ShaderExtends/blob/master/description.txt)
+* [开源许可证](https://github.com/starshine123705/ShaderExtends/blob/master/LICENSE.txt)
